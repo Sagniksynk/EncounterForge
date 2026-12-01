@@ -8,7 +8,7 @@ Build a wave, place its spawn points in the scene, and jump straight into the pa
 
 ![Encounter Designer beside the CapsuleDemo Scene view. Named spawn gizmos sit on the baked NavMesh, and the new marker is highlighted in the Arena Spawns tab.](docs/media/encounter-designer.jpg)
 
-[Try the demo](#try-the-demo) · [See the workflow](#the-designer-workflow) · [Dungeon Arena](#dungeon-arena) · [Code map](#code-map)
+[Download the Unity package](https://github.com/Sagniksynk/EncounterForge/releases/latest) · [Try the demo](#try-the-demo) · [See the workflow](#the-designer-workflow) · [Dungeon Arena](#dungeon-arena) · [Code map](#code-map)
 
 ## The designer workflow
 
@@ -41,6 +41,8 @@ Dungeon Arena is the finished gameplay example shipped with the project. Its cus
 ![Dungeon Arena during combat, with the Knight, approaching skeletons, and Fire Rain illuminating the center of the room.](docs/media/dungeon-arena.jpg)
 
 ## Try the demo
+
+The [release package](https://github.com/Sagniksynk/EncounterForge/releases/latest) includes the Encounter Designer, its runtime scripts, and CapsuleDemo. For the complete Dungeon Arena showcase, open the repository project using the steps below.
 
 1. Open the repository folder in **Unity Hub** with **Unity 6000.6.5f1**. Let Unity import the assets and resolve the packages.
 2. Open [CapsuleDemo](Assets/Scenes/CapsuleDemo.unity). Open **Window → Encounter Forge → Encounter Designer** and select **Capsule Encounter** in the asset field.
