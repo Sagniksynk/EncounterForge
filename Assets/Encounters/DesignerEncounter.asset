@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 001876f58a551b24388a5601d5cf73cd, type: 3}
+  m_Name: DesignerEncounter
+  m_EditorClassIdentifier: EncounterForge.Gameplay::EncounterDefinition
+  notes: 
+  waves:
+  - waveName: 
+    startDelay: 0
+    advanceMode: 0
+    remainingThreshold: 1
+    timedAdvanceSeconds: 12
+    healPlayerOnClear: 0
+    spawns:
+    - prefab: {fileID: 8883341853126955890, guid: d1a2118584913d04d8522e21548f5f5f, type: 3}
+      marker: 0
+      spawnPointId: 
+      count: 1
+      spawnDelay: 0
+      staggerInterval: 0
+      spreadRadius: 0.65
+      spawnGroup: Hall
+      minPlayerDistance: 6
+      preferOutOfSight: 1
+      requirePathToPlayer: 1
+      useStatOverrides: 0
+      variantLabel: Elite
+      healthMultiplier: 1
+      damageMultiplier: 1
+      speedMultiplier: 1
+      scaleMultiplier: 1
+    - prefab: {fileID: 8883341853126955890, guid: d1a2118584913d04d8522e21548f5f5f, type: 3}
+      marker: 1
+      spawnPointId: 
+      count: 1
+      spawnDelay: 0
+      staggerInterval: 0
+      spreadRadius: 0.65
+      spawnGroup: Hall
+      minPlayerDistance: 6
+      preferOutOfSight: 1
+      requirePathToPlayer: 1
+      useStatOverrides: 0
+      variantLabel: Elite
+      healthMultiplier: 1
+      damageMultiplier: 1
+      speedMultiplier: 1
+      scaleMultiplier: 1
+    - prefab: {fileID: 252004235998318754, guid: db4986d0b9462074e9d010027c9f605e, type: 3}
+      marker: 0
+      spawnPointId: Spawn C
+      count: 1
+      spawnDelay: 0
+      staggerInterval: 0
+      spreadRadius: 0.65
+      spawnGroup: Hall
+      minPlayerDistance: 6
+      preferOutOfSight: 1
+      requirePathToPlayer: 1
+      useStatOverrides: 0
+      variantLabel: Elite
+      healthMultiplier: 1
+      damageMultiplier: 1
+      speedMultiplier: 1
+      scaleMultiplier: 1
+  - waveName: 
+    startDelay: 0
+    advanceMode: 0
+    remainingThreshold: 1
+    timedAdvanceSeconds: 12
+    healPlayerOnClear: 0
+    spawns:
+    - prefab: {fileID: 8883341853126955890, guid: d1a2118584913d04d8522e21548f5f5f, type: 3}
+      marker: 0
+      spawnPointId: 
+      count: 1
+      spawnDelay: 0
+      staggerInterval: 0
+      spreadRadius: 0.65
+      spawnGroup: Hall
+      minPlayerDistance: 6
+      preferOutOfSight: 1
+      requirePathToPlayer: 1
+      useStatOverrides: 0
+      variantLabel: Elite
+      healthMultiplier: 1
+      damageMultiplier: 1
+      speedMultiplier: 1
+      scaleMultiplier: 1
+    - prefab: {fileID: 252004235998318754, guid: db4986d0b9462074e9d010027c9f605e, type: 3}
+      marker: 1
+      spawnPointId: 
+      count: 1
+      spawnDelay: 0
+      staggerInterval: 0
+      spreadRadius: 0.65
+      spawnGroup: Hall
+      minPlayerDistance: 6
+      preferOutOfSight: 1
+      requirePathToPlayer: 1
+      useStatOverrides: 0
+      variantLabel: Elite
+      healthMultiplier: 1
+      damageMultiplier: 1
+      speedMultiplier: 1
+      scaleMultiplier: 1
+  difficulty:
+    easy:
+      healthMultiplier: 0.75
+      damageMultiplier: 0.7
+      extraEnemyPercent: 0
+    normal:
+      healthMultiplier: 1
+      damageMultiplier: 1
+      extraEnemyPercent: 0
+    hard:
+      healthMultiplier: 1.35
+      damageMultiplier: 1.3
+      extraEnemyPercent: 25

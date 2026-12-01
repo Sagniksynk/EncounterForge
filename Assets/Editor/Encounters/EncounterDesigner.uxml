@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Style src="EncounterDesigner.uss" />
+    <ui:VisualElement class="designer">
+        <uie:ObjectField name="encounter-asset" label="Encounter Asset" />
+        <ui:VisualElement class="toolbar-row">
+            <ui:Button name="new-encounter" text="New" class="compact-btn" />
+            <ui:Button name="duplicate-encounter" text="Duplicate" class="compact-btn" />
+            <ui:Button name="assign-arena" text="Assign to Arena" class="compact-btn" />
+            <ui:Toggle name="gizmos-toggle" label="Scene Gizmos" value="true" />
+        </ui:VisualElement>
+        <ui:VisualElement class="playtest-row">
+            <ui:DropdownField name="start-wave-picker" label="Playtest Start" class="field-md" />
+            <ui:Button name="playtest-btn" text="▶ Playtest" class="primary-btn compact-btn" />
+            <ui:Label name="assignment-status" class="detail" />
+        </ui:VisualElement>
+        <ui:HelpBox name="scene-status" />
+        <ui:VisualElement name="telemetry-bar" class="telemetry-bar">
+            <ui:Label name="telemetry-summary" text="Select an encounter asset." class="telemetry-stat" />
+            <ui:Label name="validation-pill" text="Ready" class="status-pill pill-ok" />
+        </ui:VisualElement>
+        <ui:VisualElement class="tab-bar">
+            <ui:Button name="tab-waves" text="Waves" class="tab-btn tab-active" />
+            <ui:Button name="tab-spawns" text="Arena Spawns" class="tab-btn" />
+            <ui:Button name="tab-roster" text="Enemy Roster" class="tab-btn" />
+        </ui:VisualElement>
+        <ui:VisualElement name="panel-waves" class="tab-content">
+            <ui:VisualElement class="section-header">
+                <ui:Label name="wave-count" text="Waves" class="heading" />
+                <ui:Button name="add-wave" text="+ Add Wave" class="primary-btn compact-btn" />
+            </ui:VisualElement>
+            <ui:ScrollView name="waves-scroll" class="tab-content" />
+        </ui:VisualElement>
+        <ui:ScrollView name="panel-spawns" class="tab-content hidden" />
+        <ui:ScrollView name="panel-roster" class="tab-content hidden" />
+    </ui:VisualElement>
+</ui:UXML>

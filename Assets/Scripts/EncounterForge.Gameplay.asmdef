@@ -1,0 +1,7 @@
+{
+    "name": "EncounterForge.Gameplay",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ]
+}
