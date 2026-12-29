@@ -42,7 +42,7 @@ Dungeon Arena is the finished gameplay example shipped with the project. Its cus
 
 ## Try the demo
 
-No release package is currently published. To try the demo, open the repository project using the steps below.
+A [source-only prerelease](https://github.com/Sagniksynk/EncounterForge/releases/tag/v3.0.0-preview.1) is available. It is not an installable .unitypackage or standalone build. Extract the source archive or use the repository project, then follow the steps below. The exact tagged snapshot and a clean import have not been tested; see the release notes for local validation and known observations.
 
 1. Open the repository folder in **Unity Hub** with **Unity 6000.6.5f1**. Let Unity import the assets and resolve the packages.
 2. Open [CapsuleDemo](Assets/Scenes/CapsuleDemo.unity). Open **Window → Encounter Forge → Encounter Designer** and select **Capsule Encounter** in the asset field.
