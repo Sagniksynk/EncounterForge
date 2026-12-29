@@ -8,7 +8,7 @@ Build a wave, place its spawn points in the scene, and jump straight into the pa
 
 ![Encounter Designer beside the CapsuleDemo Scene view. Named spawn gizmos sit on the baked NavMesh, and the new marker is highlighted in the Arena Spawns tab.](docs/media/encounter-designer.jpg)
 
-[Download the Unity package](https://github.com/Sagniksynk/EncounterForge/releases/latest) · [Try the demo](#try-the-demo) · [See the workflow](#the-designer-workflow) · [Dungeon Arena](#dungeon-arena) · [Code map](#code-map)
+[Try the demo](#try-the-demo) · [See the workflow](#the-designer-workflow) · [Dungeon Arena](#dungeon-arena) · [Code map](#code-map)
 
 ## The designer workflow
 
@@ -42,7 +42,7 @@ Dungeon Arena is the finished gameplay example shipped with the project. Its cus
 
 ## Try the demo
 
-The [release package](https://github.com/Sagniksynk/EncounterForge/releases/latest) includes the Encounter Designer, its runtime scripts, and CapsuleDemo. For the complete Dungeon Arena showcase, open the repository project using the steps below.
+No release package is currently published. To try the demo, open the repository project using the steps below.
 
 1. Open the repository folder in **Unity Hub** with **Unity 6000.6.5f1**. Let Unity import the assets and resolve the packages.
 2. Open [CapsuleDemo](Assets/Scenes/CapsuleDemo.unity). Open **Window → Encounter Forge → Encounter Designer** and select **Capsule Encounter** in the asset field.
@@ -61,3 +61,7 @@ The [Edit Mode tests](Assets/Tests/Editor/EncounterForgeTests.cs) cover spawn se
 ## Asset credits
 
 The demo uses [Kay Lousberg’s KayKit assets](https://www.kaylousberg.com/), including the [Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack), [Adventurers](https://kaylousberg.itch.io/kaykit-adventurers), and [Skeletons](https://kaylousberg.itch.io/kaykit-skeletons). The imported packs include their original CC0 notices.
+
+## License
+
+Original EncounterForge code is licensed under the [MIT License](LICENSE). Third-party assets and packages remain under their respective licenses; their notices are retained.
